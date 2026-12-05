@@ -80,6 +80,29 @@ content:
       - heading: "Astrología Predictiva"
         copy: "Reflexiona sobre las etapas venideras y los temas recurrentes mediante tránsitos, progresiones y retornos solares como herramienta de discernimiento."
 
+  # Block: Gift Card Section
+  - component: "gift-card"
+    eyebrow: "Un Regalo con Sentido"
+    header: "Tarjeta Regalo"
+    copy: "Un detalle significativo para una fecha especial."
+    paragraphs:
+      - "Sorprende a alguien querido con una lectura astrológica personalizada junto a la Dra. Glenda Ferreira."
+      - "Más que un obsequio, es un espacio de introspección para comprender sus procesos espirituales, sus aprendizajes kármicos y el sentido de la etapa que está viviendo."
+    highlights:
+      - "Entrega digital personalizada lista para obsequiar"
+      - "Sesión privada vía Zoom grabada en alta calidad"
+      - "Disponible en español o inglés desde cualquier país"
+    card_badge: "TARJETA REGALO"
+    card_title: "Lectura Astrológica"
+    card_subtitle: "Dra. Glenda Ferreira, M.D."
+    card_footer_left: "Vía Zoom · Grabada en HD"
+    card_footer_right: "ES / EN"
+    card_hint: "Mueve el cursor sobre la tarjeta"
+    button:
+      text: "Consultar Tarjeta Regalo"
+      url: "https://wa.me/573054315796?text=Hola,%20quisiera%20recibir%20informaci%C3%B3n%20sobre%20la%20Tarjeta%20Regalo."
+      style: "accent"
+
   # Block 2: A Split Content Section
   - component: "split-content"
     header: "Mi Experiencia"
