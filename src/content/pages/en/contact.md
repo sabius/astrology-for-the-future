@@ -8,7 +8,7 @@ content:
   - component: "celestial-hero"
     compact: true
     eyebrow: "Consultations & Contact"
-    header: "Contact Dr. Glenda Ferreira"
+    header: "Book a Consultation"
     copy: "Explore your birth chart and reflect on the patterns, themes, and transitions that shape your life. Book a personal consultation or get in touch if you have any questions. I would be pleased to hear from you."
     button:
       text: "Book a Reading"
