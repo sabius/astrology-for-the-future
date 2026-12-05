@@ -8,7 +8,7 @@ content:
   - component: "celestial-hero"
     compact: true
     eyebrow: "Consultas y Contacto"
-    header: "Contacto con la Dra. Glenda Ferreira"
+    header: "Agenda tu Consulta"
     copy: "Explora tu carta natal y reflexiona sobre los patrones, temas y transiciones que dan forma a tu vida. Agenda una consulta personal o escríbeme si tienes alguna pregunta. Será un gusto saber de ti."
     button:
       text: "Reservar una Lectura"
