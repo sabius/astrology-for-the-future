@@ -118,6 +118,8 @@ export class CelestialGiftCard extends HTMLElement {
       this.resizeCanvas();
       if (this.reducedMotion) {
         this.drawFrame(0, 0);
+      } else if (this.isVisible && this.width > 0 && this.rafId === null) {
+        this.startLoop();
       }
     });
     this.resizeObserver.observe(this.cardStage);

@@ -80,6 +80,29 @@ content:
       - heading: "Predictive Astrology"
         copy: "Reflect on upcoming phases and recurring themes using transits, progressions, and solar returns as a tool for discernment."
 
+  # Block: Gift Card Section
+  - component: "gift-card"
+    eyebrow: "A Meaningful Gift"
+    header: "Gift Card"
+    copy: "A thoughtful gesture for a special occasion."
+    paragraphs:
+      - "Surprise someone dear with a personalized astrology reading with Dr. Glenda Ferreira."
+      - "More than a gift, it is a space for reflection—to understand their spiritual path, karmic lessons, and the deeper meaning of the chapter they are living through."
+    highlights:
+      - "Personalized digital card ready to send"
+      - "Private Zoom session recorded in HD"
+      - "Available in English or Spanish worldwide"
+    card_badge: "GIFT CARD"
+    card_title: "Astrology Reading"
+    card_subtitle: "Dr. Glenda Ferreira, M.D."
+    card_footer_left: "Online via Zoom · HD Recording"
+    card_footer_right: "EN / ES"
+    card_hint: "Move cursor over the card"
+    button:
+      text: "Inquire About Gift Cards"
+      url: "https://wa.me/573054315796?text=Hello,%20I%20would%20like%20information%20about%20a%20Gift%20Card."
+      style: "accent"
+
   # Block 2: A Split Content Section
   - component: "split-content"
     header: "My Experience"
